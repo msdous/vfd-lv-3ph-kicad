@@ -1,0 +1,204 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3f46f5d2-850d-4500-b249-a2ae45dcfbe0")
+	(paper "A4")
+	(title_block
+		(title "VFD-LV-3PH Root")
+		(rev "A")
+		(company "Abderrahmane Messaoudi")
+		(comment 1 "Low-voltage three-phase VFD inverter, 24 V bus, 5 A per phase")
+	)
+	(lib_symbols)
+	(sheet
+		(at 30.48 99.06)
+		(size 76.2 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0ef538be-f845-40b2-93a3-b9877e8d5165")
+		(property "Sheetname" "GateDrive_PowerStage"
+			(at 30.48 98.3484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_stage.kicad_sch"
+			(at 30.48 132.6646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VFD-LV-3PH"
+				(path "/3f46f5d2-850d-4500-b249-a2ae45dcfbe0"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 38.1)
+		(size 76.2 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "26174901-4817-47ec-a7f2-c4f5cb51d36a")
+		(property "Sheetname" "MCU"
+			(at 157.48 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 157.48 71.7046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VFD-LV-3PH"
+				(path "/3f46f5d2-850d-4500-b249-a2ae45dcfbe0"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 38.1)
+		(size 76.2 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4d809d15-9a1c-46a2-be46-9b62b31fe5a8")
+		(property "Sheetname" "Power"
+			(at 30.48 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 30.48 71.7046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VFD-LV-3PH"
+				(path "/3f46f5d2-850d-4500-b249-a2ae45dcfbe0"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 157.48 99.06)
+		(size 76.2 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f330359d-df1c-481e-8075-abb032875733")
+		(property "Sheetname" "Sensing_IO"
+			(at 157.48 98.3484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensing_io.kicad_sch"
+			(at 157.48 132.6646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VFD-LV-3PH"
+				(path "/3f46f5d2-850d-4500-b249-a2ae45dcfbe0"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
